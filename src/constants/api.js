@@ -5,7 +5,7 @@
 
 export const API_CONFIG = {
   BASE_URL: 'https://www.omdbapi.com/',
-  API_KEY: import.meta.env.VITE_OMDB_API_KEY || 'your_api_key_here',
+  API_KEY: import.meta.env.VITE_OMDB_API_KEY || 'ab5b2b62',
   TIMEOUT: 10000, // 10 seconds
 };
 
